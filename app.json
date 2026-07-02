@@ -14,6 +14,12 @@
     },
     "android": {
       "package": "com.local.happybudget"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "e469234d-9d40-41db-9e03-04d05f08e6b5"
+      }
+    },
+    "owner": "azural"
   }
 }
